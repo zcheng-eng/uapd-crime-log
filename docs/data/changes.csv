@@ -40,3 +40,4 @@ date,case_number,field,old,new
 2026-12-01,2610300009,offense_datetime,2026-10-30 22:56,2026-01-30 22:56
 2026-12-01,2610300009,nature,Liquor Law,Clery Crime: Liquor Law Referral
 2026-12-01,2610300009,disposition,Further Investigation,Closed w/ Referral
+2026-12-03,2611290001,disposition,Further Investigation,Closed
