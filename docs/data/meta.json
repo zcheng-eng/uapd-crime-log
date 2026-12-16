@@ -1,12 +1,12 @@
 {
   "source": "https://uapd.arizona.edu/public-information/uapd-daily-activity-log",
-  "last_run": "2026-12-15 23:57",
+  "last_run": "2026-12-16 15:10",
   "coverage_start": "2018-01-01",
   "timezone": "America/Phoenix",
-  "rows": 28945,
-  "pages_scanned": 42,
-  "new_rows": 3,
+  "rows": 28959,
+  "pages_scanned": 43,
+  "new_rows": 14,
   "changed_fields": 0,
   "case_pages_fetched": 500,
-  "details_missing": 3269
+  "details_missing": 2783
 }
