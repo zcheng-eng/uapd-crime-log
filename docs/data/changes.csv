@@ -44,3 +44,7 @@ date,case_number,field,old,new
 2026-12-11,2612080004,report_datetime,,2026-12-08 15:10
 2026-12-11,2612080004,offense_datetime,,2026-12-08 15:10
 2026-12-15,2612100001,disposition,Further Investigation,Closed w/ Referral
+2026-12-19,2612130006,report_datetime,2026-12-13 18:53,2026-12-13 20:23
+2026-12-19,2612130006,offense_datetime,2026-12-10 12:00,2026-12-13 18:53
+2026-12-19,2612130006,nature,Other Offenses/Phone Calls,Fraud/Defrauding
+2026-12-19,2612130006,disposition,Further Investigation,Closed
