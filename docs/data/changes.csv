@@ -48,3 +48,13 @@ date,case_number,field,old,new
 2026-12-19,2612130006,offense_datetime,2026-12-10 12:00,2026-12-13 18:53
 2026-12-19,2612130006,nature,Other Offenses/Phone Calls,Fraud/Defrauding
 2026-12-19,2612130006,disposition,Further Investigation,Closed
+2026-12-21,2612170006,nature,Attempted Theft,Clery Crime: Drug Law Arrest Attempted Theft
+2026-12-21,2612160008,nature,Fire (Not Arson),Clery Crime: Arson
+2026-12-21,2612160002,disposition,Further Investigation,Closed
+2026-12-21,2612150003,nature,Clery Crime: Burglary Arrest,Burglary
+2026-12-21,2612150001,nature,Other Offenses/Misdemeanors,Clery Crime: Stalking
+2026-12-21,2612150001,disposition,Closed,Further Investigation
+2026-12-21,2612130006,report_datetime,2026-12-13 20:23,2026-12-13 18:53
+2026-12-21,2612130006,offense_datetime,2026-12-13 18:53,2026-12-10 12:00
+2026-12-21,2612130006,nature,Fraud/Defrauding,Other Offenses/Phone Calls
+2026-12-21,2612080004,disposition,Further Investigation,Closed w/ Arrest
